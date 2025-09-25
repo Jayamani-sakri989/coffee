@@ -1,0 +1,60 @@
+#sign{
+    height:800px;
+    background-image: linear-gradient(rgb(97, 38, 16),black);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color: white;
+    
+}
+#up{
+    height:500px;
+    background-image: linear-gradient(rgb(97, 38, 16),black);
+    border: 2px solid black;
+    width: 300px;
+    border-radius: 20px;
+    box-shadow: white;
+    color: white;
+
+}
+#button{
+    padding-left: 80px;
+    padding-right: 80px;
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+#text{
+    
+    padding-right: 60px;
+    border-radius: 5px;
+    color: black;
+}
+#pass{
+    padding-right: 60px;
+    border-radius: 5px;
+    
+}
+#mail{
+    padding-right: 60px;
+    border-radius: 5px;
+   
+}
+#phone{
+    padding-right: 60px;
+    border-radius: 5px;
+    padding-top: 5px;
+   
+}
+#cancel{
+    padding-left: 80px;
+    padding-right: 80px;
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-top: -20px;
+}

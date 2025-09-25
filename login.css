@@ -1,0 +1,38 @@
+#Login{
+    height:800px;
+    background-image: linear-gradient(rgb(97, 38, 16),black);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color: white;
+    
+}
+#Page{
+    height:300px;
+    background-image: linear-gradient(rgb(97, 38, 16),black);
+    border: 2px solid black;
+    width: 400px;
+    border-radius: 20px;
+    box-shadow: white;
+    color: white;
+}
+#button{
+    padding-left: 80px;
+    padding-right: 80px;
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+#text{
+    
+    padding-right: 60px;
+    border-radius: 5px;
+    color: black;
+}
+#pass{
+    padding-right: 60px;
+    border-radius: 5px;
+    
+}
